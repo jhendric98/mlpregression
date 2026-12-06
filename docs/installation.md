@@ -16,7 +16,7 @@ This guide provides detailed installation instructions for mlpregression across 
 
 ### Minimum Requirements
 
-- **Python**: 3.10, 3.11, or 3.12 (3.13 not yet supported by TensorFlow)
+- **Python**: 3.11 or 3.12 (3.13 not yet supported by TensorFlow)
 - **Operating System**: Windows 10+, macOS 10.15+, or Linux (Ubuntu 18.04+)
 - **Memory**: 4GB RAM (8GB recommended)
 - **Disk Space**: 2GB free space
